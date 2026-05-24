@@ -1,47 +1,57 @@
 Conceptos básicos de arrays, for y for...of – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angeli Florez
+Fecha: 24/05/2026
+Nombre de la rama: angeli_florez
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un array en JavaScript?
 
 Respuesta:
+Un array es una estructura de datos que permite guardar varios valores en una sola variable, organizados en orden y separados por comas dentro de corchetes.
 
 2. ¿Para qué sirve guardar varios datos en un array?
 
 Respuesta:
+Sirve para organizar información relacionada en un solo lugar, lo que facilita acceder a ella, recorrerla y procesarla sin necesidad de crear muchas variables separadas.
 
 3. ¿Qué tipo de información comunitaria podría guardarse en un array?
 
 Respuesta:
+Se pueden guardar nombres de comunidades, propuestas ciudadanas, mensajes de convocatoria, fuentes de información o actividades pendientes del barrio.
 
 4. ¿Qué hace un for tradicional?
 
 Respuesta:
+Repite un bloque de código un número determinado de veces, usando un contador (i) que empieza en cero y aumenta en cada vuelta hasta llegar al límite establecido.
 
 5. ¿Qué representa la variable i en un for tradicional?
 
 Respuesta:
+Representa el índice o posición actual dentro del array. Comienza en 0 y va aumentando de uno en uno en cada repetición del ciclo.
 
 6. ¿Qué significa .length?
 
 Respuesta:
+Es una propiedad de los arrays que indica cuántos elementos contiene. Por ejemplo, si un array tiene 4 elementos, su .length es 4.
 
 7. ¿Qué hace for...of?
 
 Respuesta:
+Recorre cada elemento de un array directamente, sin necesidad de usar un índice numérico. En cada vuelta, la variable definida recibe el valor del elemento actual.
 
 8. ¿Qué diferencia inicial encuentras entre for y for...of?
 
 Respuesta:
+El for tradicional usa un contador (i) para acceder a cada posición del array, mientras que for...of accede directamente al valor de cada elemento sin necesidad de índice, lo que hace el código más simple de leer.
 
 9. ¿Qué hace el comando npm run revisar?
 
 Respuesta:
+Ejecuta el script llamado "revisar" definido en package.json, que a su vez corre el archivo array-basico.js con Node.js y muestra el array de comunidades en la terminal.
 
 10. ¿Cómo puede ayudar un array organizado a la participación ciudadana?
 
 Respuesta:
+Un array organizado permite listar claramente propuestas, mensajes y actividades de la comunidad, facilitando que todos los ciudadanos accedan a la misma información de manera ordenada y transparente.

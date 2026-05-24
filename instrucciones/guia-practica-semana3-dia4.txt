@@ -4,7 +4,7 @@ Actividad:
 Arrays, for y for...of: recorrer listas de información comunitaria.
 
 Repositorio:
-Repositorio dispuesto por el docente.
+https://github.com/mmgranda/programadores-para-la-paz-semana3-dia4.git
 
 Importante:
 No debes trabajar directamente en main.
